@@ -1,0 +1,80 @@
+
+.products{
+ width:95vw;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+  padding:20px;
+  background-image: url(https://static.vecteezy.com/system/resources/thumbnails/040/890/255/small_2x/ai-generated-empty-wooden-table-on-the-natural-background-for-product-display-free-photo.jpg);
+  background-size: cover;
+  
+}
+
+.h{
+
+  color: red;
+}
+.pr{
+  flex-grow: 1;
+}
+.inx{
+
+  padding:10px;
+}
+.inx Button{
+  color:yellow;
+  margin-left: 2px;
+
+}
+
+.nav{
+  background-color:rgb(255, 102, 0);
+
+  
+}
+.lis{
+  list-style: none;
+ 
+}
+.lis label{
+  padding:0px 10px;
+  letter-spacing: 2px;
+
+}
+.lis .del{
+  margin-left: 10px;
+  color:rgb(225, 2, 2);
+  
+  
+}
+.inp{
+  background-color: rgb(213, 140, 140);
+
+}
+.inp:hover{
+  background-color:rgba(37, 255, 37, 0.499);
+  
+}
+.lis svg{
+  outline: none;
+}
+
+.tlist{
+  width:50vw;
+  margin:20px 50px 50px 300px ;
+  text-align: center;
+  border:2px solid grey;
+  font-size: 20px; 
+  background-color: grey;
+  padding-top:20px
+}
+.btn1{
+  margin:10px;
+  
+}
+Button{
+  size:20px
+}
+
